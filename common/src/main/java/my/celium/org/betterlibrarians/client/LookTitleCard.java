@@ -15,7 +15,6 @@ import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.core.Holder;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.network.chat.Component;
-import net.minecraft.network.chat.FormattedText;
 import net.minecraft.resources.Identifier;
 import net.minecraft.world.entity.npc.villager.AbstractVillager;
 import net.minecraft.world.entity.npc.villager.Villager;
@@ -244,8 +243,7 @@ public final class LookTitleCard {
             return text;
         }
         int room = maxWidth - font.width("…");
-        FormattedText cut = font.substrByWidth(text, Math.max(0, room));
-        return Component.literal(cut.getString() + "…");
+        return Component.literal(font.plainSubstrByWidth(text.getString(), Math.max(0, room)) + "…");
     }
 
     private record Line(Component text, int colorArgb, boolean book, int cost) {

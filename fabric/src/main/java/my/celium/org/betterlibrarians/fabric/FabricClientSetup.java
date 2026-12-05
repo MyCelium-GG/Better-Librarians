@@ -1,5 +1,9 @@
 package my.celium.org.betterlibrarians.fabric;
 
+import my.celium.org.command.Arguments;
+import net.minecraft.client.DeltaTracker;
+import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.screens.Screen;
 import com.mojang.brigadier.arguments.StringArgumentType;
 import com.mojang.brigadier.builder.LiteralArgumentBuilder;
 import com.mojang.brigadier.builder.RequiredArgumentBuilder;
@@ -34,18 +38,36 @@ final class FabricClientSetup {
     private FabricClientSetup() {
     }
 
+    // The screen and HUD callbacks lost their mouse/timer arguments in 26.4; the overloads below
+    // let one method reference fit either shape.
+    private static void afterMerchant(Screen screen, GuiGraphicsExtractor gfx) {
+        if (screen instanceof MerchantScreen merchant) {
+            VillagerCatalog.recordScreen(merchant);
+            TradeScreenRestock.render(merchant, gfx);
+        }
+    }
+
+    private static void afterMerchant(Screen screen, GuiGraphicsExtractor gfx, int mouseX, int mouseY, float tick) {
+        afterMerchant(screen, gfx);
+    }
+
+    private static void hud(GuiGraphicsExtractor gfx) {
+        LookTitleCard.render(gfx);
+    }
+
+    private static void hud(GuiGraphicsExtractor gfx, DeltaTracker tracker) {
+        LookTitleCard.render(gfx);
+    }
+
     static void start() {
         VillagerDataStore.load();
         KeyMappingHelper.registerKeyMapping(LibrarianClient.OPEN_KEY);
         ScreenEvents.AFTER_INIT.register((client, screen, width, height) -> {
             if (screen instanceof MerchantScreen merchant) {
-                ScreenEvents.afterExtract(merchant).register((current, gfx, mouseX, mouseY, tick) -> {
-                    VillagerCatalog.recordScreen(merchant);
-                    TradeScreenRestock.render(merchant, gfx);
-                });
+                ScreenEvents.afterExtract(merchant).register(FabricClientSetup::afterMerchant);
             }
         });
-        HudElementRegistry.addLast(HUD_ID, (gfx, tracker) -> LookTitleCard.render(gfx));
+        HudElementRegistry.addLast(HUD_ID, FabricClientSetup::hud);
         ClientTickEvents.END_CLIENT_TICK.register(client -> LibrarianClient.tick(client));
         ClientPlayConnectionEvents.DISCONNECT.register((handler, client) -> RestockClient.clear());
         ClientCommandRegistrationCallback.EVENT.register(
@@ -59,7 +81,7 @@ final class FabricClientSetup {
     private static LiteralArgumentBuilder<FabricClientCommandSource> buildCommand() {
         return LiteralArgumentBuilder.<FabricClientCommandSource>literal(COMMAND_ROOT)
                 .then(RequiredArgumentBuilder.<FabricClientCommandSource, String>argument(
-                                ARGUMENT_NAME, StringArgumentType.greedyString())
+                                ARGUMENT_NAME, Arguments.greedyString())
                         .executes(context -> deliver(context.getSource(),
                                 RenameActions.setName(StringArgumentType.getString(context, ARGUMENT_NAME)))))
                 .then(LiteralArgumentBuilder.<FabricClientCommandSource>literal(LITERAL_CLEAR)

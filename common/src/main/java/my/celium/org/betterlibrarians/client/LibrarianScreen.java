@@ -19,7 +19,7 @@ import my.celium.org.client.MycelTheme;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.client.gui.components.EditBox;
-import net.minecraft.client.gui.screens.Screen;
+import my.celium.org.betterlibrarians.compat.CompatScreen;
 import net.minecraft.client.input.MouseButtonEvent;
 import net.minecraft.network.chat.Component;
 import net.minecraft.world.item.ItemStack;
@@ -30,7 +30,7 @@ import net.minecraft.world.item.Items;
  * sells it, cheapest first; pick one to read all their books and make them
  * glow. Client only.
  */
-public final class LibrarianScreen extends Screen {
+public final class LibrarianScreen extends CompatScreen {
     private static final int TITLE_BAR = 20;
     private static final int PAD = 8;
     private static final int LIST_W = 150;
@@ -181,7 +181,7 @@ public final class LibrarianScreen extends Screen {
     }
 
     @Override
-    public void extractRenderState(GuiGraphicsExtractor gfx, int mx, int my, float a) {
+    protected void extract(GuiGraphicsExtractor gfx, int mx, int my, float a) {
         int x0 = px();
         int y0 = py();
         int x1 = x0 + panelW();
@@ -198,7 +198,7 @@ public final class LibrarianScreen extends Screen {
         gfx.fill(listX() + 1, fieldY + 1, listX() + LIST_W - 1, fieldY + 13, MycelTheme.SURFACE);
         drawList(gfx, mx, my);
         drawSelected(gfx);
-        super.extractRenderState(gfx, mx, my, a);
+        extractWidgets(gfx, mx, my, a);
     }
 
     private void drawList(GuiGraphicsExtractor gfx, int mx, int my) {

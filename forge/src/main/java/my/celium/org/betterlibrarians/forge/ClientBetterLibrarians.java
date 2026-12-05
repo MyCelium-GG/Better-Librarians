@@ -1,5 +1,6 @@
 package my.celium.org.betterlibrarians.forge;
 
+import my.celium.org.command.Arguments;
 import my.celium.org.betterlibrarians.client.RestockClient;
 import my.celium.org.betterlibrarians.client.TradeScreenRestock;
 import net.minecraftforge.client.event.ClientPlayerNetworkEvent;
@@ -72,7 +73,7 @@ public final class ClientBetterLibrarians {
 
     private static LiteralArgumentBuilder<CommandSourceStack> buildCommand() {
         return Commands.literal(COMMAND_ROOT)
-                .then(Commands.argument(ARGUMENT_NAME, StringArgumentType.greedyString())
+                .then(Commands.argument(ARGUMENT_NAME, Arguments.greedyString())
                         .executes(context -> deliver(context.getSource(),
                                 RenameActions.setName(StringArgumentType.getString(context, ARGUMENT_NAME)))))
                 .then(Commands.literal(LITERAL_CLEAR)
