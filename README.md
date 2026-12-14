@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/MyCelium-GG/Better-Librarians/ca5690e404b3/docs/img/banners/header.svg" alt="Better Librarians" width="100%">
-</p>
+![Better Librarians](docs/img/page/title.png)
 
 <p align="center">
   <a href="https://www.curseforge.com/minecraft/mc-mods/better-librarians"><img src="https://img.shields.io/curseforge/dt/1728734?style=flat-square&logo=curseforge&logoColor=white&label=downloads&color=F16436" alt="CurseForge downloads"></a>
@@ -13,46 +11,77 @@
   <a href="https://github.com/MyCelium-GG/Better-Librarians/blob/main/LICENSE"><img src="https://img.shields.io/github/license/MyCelium-GG/Better-Librarians?style=flat-square&color=F2C14E" alt="License"></a>
 </p>
 
-<a href="https://www.curseforge.com/minecraft/mc-mods/mycel"><img src="https://raw.githubusercontent.com/MyCelium-GG/Better-Librarians/b0b47fee251e/docs/img/banners/mycel-required.svg" alt="Mycel is required: this mod needs the Mycel library to run. Install Mycel next to it, for the same Minecraft version and loader. Download it from CurseForge." width="100%"></a>
+<p align="center">
+  <a href="https://wiki.mycelium-gg.org/betterlibrarians/"><img src="docs/img/page/b-wiki.png" alt="Wiki" height="45"></a>
+  <a href="https://www.curseforge.com/minecraft/mc-mods/mycel"><img src="docs/img/page/b-mycel.png" alt="Get Mycel" height="45"></a>
+</p>
 
-![About the mod](https://raw.githubusercontent.com/MyCelium-GG/Better-Librarians/ca5690e404b3/docs/img/banners/about-the-mod.svg)
+![A librarian's card: Mending for 24 and Sharpness V for 31 emeralds, 2 trades sold out, restocks in 0:43](docs/img/page/restock-card.png)
 
-<img src="https://raw.githubusercontent.com/MyCelium-GG/Better-Librarians/ca5690e404b3/docs/img/banners/about.svg" alt="Better Librarians Look at a librarian, see their books and prices on a small card, with no trading screen. See which trades are sold out and exactly when a villager restocks. Search every librarian you have traded with to find who sells Mending, cheapest first, and make them glow. Rename villagers with colorful names floating above their heads." width="100%">
+![What it does](docs/img/page/h-what-it-does.png)
 
-![A librarian's card: Mending 24 and Sharpness V 31 emeralds, 2 trades sold out, Restocks in 0:43](https://wiki.mycelium-gg.org/betterlibrarians/img/restock-card.png?v=130)
+You have a hall full of librarians and no idea anymore who sells Mending. Better Librarians remembers it for you. Look at a librarian and a small card shows their books and prices, without opening the trading screen.
 
-![The look-at card](https://raw.githubusercontent.com/MyCelium-GG/Better-Librarians/ca5690e404b3/docs/img/banners/the-look-at-card.svg)
+The card also shows their level. Books at their highest level are gold, the rest are white. A villager is remembered from the first time you open their trades, and that stays saved after a restart.
 
-<img src="https://raw.githubusercontent.com/MyCelium-GG/Better-Librarians/ca5690e404b3/docs/img/banners/the-look-at-card-box.svg" alt="Books and prices: Point your crosshair at a librarian and a card shows their profession and level, each enchanted book they sell and its emerald price. Gold means maxed: Max-level books in gold, lower levels in white. Catalogued on sight: The client only learns a villager's trades while the trading screen is open, so each librarian is catalogued the first time you open their trades. Prices update " width="100%">
+![Search all your librarians](docs/img/page/h-search-all-your-librarians.png)
 
-![The restock timer](https://raw.githubusercontent.com/MyCelium-GG/Better-Librarians/ca5690e404b3/docs/img/banners/the-restock-timer.svg)
+Press **K** and type what you need, for example "mending". You see everyone who sells it, cheapest first, with distance and direction. Make one glow and walk straight to them.
 
-<img src="https://raw.githubusercontent.com/MyCelium-GG/Better-Librarians/ca5690e404b3/docs/img/banners/the-restock-timer-box.svg" alt="The card and the trading screen show which trades are sold out and when the villager restocks next: &quot;Restocks in 4:10&quot;, &quot;Restocks any moment now&quot; or &quot;Restocked twice today, next in 12:30&quot;. It works for every working villager, not only librarians. Exact with the mod on the server: Always in singleplayer. The server sends the stock of the villagers near you once a second. An estimate elsewhere: On s" width="100%">
+Each world and each server has its own list, so nothing gets mixed up.
 
-![A librarian whose lectern is 4 blocks away: Can't restock here](https://wiki.mycelium-gg.org/betterlibrarians/img/restock-too-far.png?v=130)
+![The librarian list searched for mending: two librarians sell it, cheapest first](docs/img/page/search.png)
 
-![The trading screen with 2 trades sold out and Restocks in 0:45 under it](https://wiki.mycelium-gg.org/betterlibrarians/img/restock-trades.png?v=130)
+![Know when they restock](docs/img/page/h-know-when-they-restock.png)
 
-![The librarian list](https://raw.githubusercontent.com/MyCelium-GG/Better-Librarians/ca5690e404b3/docs/img/banners/the-librarian-list.svg)
+A trade is sold out and you don't know how long to wait? The card and the trading screen show the time until the next restock. This works for every villager with a job, not only librarians.
 
-<img src="https://raw.githubusercontent.com/MyCelium-GG/Better-Librarians/ca5690e404b3/docs/img/banners/the-librarian-list-box.svg" alt="Press K (rebindable under Controls, Gameplay) or run /librarians. Every librarian you have traded with in this world or server is listed, nearest first, with distance and direction. Type a book to see who sells it, cheapest first. The selected librarian shows their stock. Find makes a nearby librarian glow for 30 seconds, and Forget removes one from the list." width="100%">
+It also tells you when a villager can't restock at all, for example because the lectern is too far away from their cell.
 
-![The librarian list searched for mending: two librarians sell it, cheapest first](https://wiki.mycelium-gg.org/betterlibrarians/img/search.png)
+![The trading screen with 2 trades sold out and Restocks in 0:45 under it](docs/img/page/restock-trades.png)
 
-![Renaming](https://raw.githubusercontent.com/MyCelium-GG/Better-Librarians/ca5690e404b3/docs/img/banners/renaming.svg)
+![Give them names](docs/img/page/h-give-them-names.png)
 
-<img src="https://raw.githubusercontent.com/MyCelium-GG/Better-Librarians/ca5690e404b3/docs/img/banners/renaming-box.svg" alt="Command: /vname /vname &aBob the &lBrave: Sets a floating name above the villager you look at, also shown on the card. Removed with /vname clear. Legacy codes: &0 to &9 and &a to &f colors, &l bold, &o italic, &n underline, &m strikethrough, &k obfuscated, &r reset. True RGB: &#RRGGBB, {#RRGGBB} or &x&R&R&G&G&B&B. Client side: Names are drawn by your own game; other players need the mod to see the" width="100%">
+Look at a villager and type `/vname` with a name to rename them without a name tag. Colors work too, and `/vname clear` takes the name off again.
 
-![Anonymous stats](https://raw.githubusercontent.com/MyCelium-GG/Better-Librarians/ca5690e404b3/docs/img/banners/anonymous-stats.svg)
+![How to install](docs/img/page/h-how-to-install.png)
 
-<img src="https://raw.githubusercontent.com/MyCelium-GG/Better-Librarians/ca5690e404b3/docs/img/banners/anonymous-stats-box.svg" alt="Better Librarians sends anonymous stats (how many librarians get catalogued, which features get used, and errors in its own code) to its FastStats project through Mycel. It follows Mycel's choice exactly: the one-time screen in your own game, shareStats and shareErrors in config/mycel.json on servers." width="100%">
+Put Better Librarians and Mycel, the small library all our mods use, into your mods folder. On Fabric you also need Fabric API. It runs in your own game and works on every server. If the server has it too, the restock times are exact. Otherwise they are an estimate. In singleplayer they are always exact.
 
-![Configuration](https://raw.githubusercontent.com/MyCelium-GG/Better-Librarians/ca5690e404b3/docs/img/banners/configuration.svg)
+- **Minecraft**: 26.1 to 26.4
+- **Loaders**: Fabric, Forge and NeoForge
+- **Java**: 25
+- **Languages**: English, German, Spanish, French, Dutch, Brazilian Portuguese, Russian, Polish, Italian, Japanese, Simplified Chinese
 
-<img src="https://raw.githubusercontent.com/MyCelium-GG/Better-Librarians/ca5690e404b3/docs/img/banners/configuration-table.svg" alt="Configuration table: enabled, true, Master switch; showLevel, true, Append the level (Sharpness V vs Sharpness); highlightMaxLevel, true, Gold for max-level books, white otherwise; maxBooks, 6, Maximum books listed on the card (1 to 12); showUncataloguedHint, true, Hint for librarians whose books are still unknown; restockTimer, true, Show the restock timer on the card and the trading screen; restockAllJobs, true, Sho" width="100%">
+![Settings](docs/img/page/h-settings.png)
 
-<img src="https://raw.githubusercontent.com/MyCelium-GG/Better-Librarians/ca5690e404b3/docs/img/banners/configuration-box.svg" alt="Reload live with /mycel reload betterlibrarians. A config screen is available from the mod list on Forge and NeoForge." width="100%">
+The settings are in `config/betterlibrarians.json`. You can also change them in game: from the mod list, on Fabric with Mod Menu, or with `/mycel set betterlibrarians`.
 
-![Install](https://raw.githubusercontent.com/MyCelium-GG/Better-Librarians/ca5690e404b3/docs/img/banners/install.svg)
+| Key | Default | What it does |
+| --- | --- | --- |
+| `enabled` | `true` | Master switch. Set it to `false` and the title card and renames disappear (original nameplates are restored) until you flip it back. |
+| `showLevel` | `true` | Append the enchantment level to each book (`Sharpness V` vs plain `Sharpness`). |
+| `highlightMaxLevel` | `true` | Draw max-level books in gold and lower levels in white. Turn it off and every book renders white. |
+| `maxBooks` | `6` | Maximum books listed on the card, from 1 to 12. Extra books collapse into an …and N more line. |
+| `showUncataloguedHint` | `true` | Show an Open its trades once to see its books hint for librarians whose books are still unknown. Turn it off and uncatalogued librarians only show the restock timer, if it knows anything. |
+| `restockTimer` | `true` | Show the restock timer on the card, under the trading screen and in the librarian list. On a server, this also decides whether the server sends restock times to players. |
+| `restockAllJobs` | `true` | Show the restock timer for every working villager. Off: librarians only. |
 
-<img src="https://raw.githubusercontent.com/MyCelium-GG/Better-Librarians/main/docs/img/banners/install-box.svg" alt="Install it in your own game; put it on the server too for exact restock times there. Requires Mycel. Minecraft 26.1 to 26.4 on Fabric and NeoForge, and 26.1 to 26.3 on Forge (26.4 follows once Forge supports it), Java 25. On Fabric you also need Fabric API. Without Mycel the game still starts: the mod stays off and says so in chat." width="100%">
+![Anonymous stats](docs/img/page/h-anonymous-stats.png)
+
+Better Librarians can send anonymous stats and errors in its own code. In your own game a screen asks you first, and nothing is sent before you agree. On servers it is on unless the owner sets `shareStats` and `shareErrors` to `false` in `config/mycel.json`. Nothing is sent on the very first start. [What is sent](https://wiki.mycelium-gg.org/privacy#stats-betterlibrarians)
+
+Every detail is on the wiki.
+
+<p align="center">
+  <a href="https://wiki.mycelium-gg.org/betterlibrarians/"><img src="docs/img/page/b-wiki.png" alt="Wiki" height="45"></a>
+  <a href="https://www.curseforge.com/minecraft/mc-mods/mycel"><img src="docs/img/page/b-mycel.png" alt="Get Mycel" height="45"></a>
+</p>
+
+![More from MyCelium](docs/img/page/h-more-from-mycelium.png)
+
+<p align="center">
+  <a href="https://www.curseforge.com/minecraft/mc-mods/anvil-cost-calculator"><img src="docs/img/page/b-anvil-cost-calculator.png" alt="Anvil Cost Calculator" height="45"></a>
+  <a href="https://www.curseforge.com/minecraft/mc-mods/brewing-plus"><img src="docs/img/page/b-brewing.png" alt="Brewing+" height="45"></a>
+  <a href="https://www.curseforge.com/minecraft/mc-mods/instant-xp-pickup"><img src="docs/img/page/b-instantxp.png" alt="InstantXP" height="45"></a>
+</p>

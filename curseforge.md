@@ -1,36 +1,48 @@
-# Better Librarians
+![Better Librarians](https://raw.githubusercontent.com/MyCelium-GG/Better-Librarians/main/docs/img/page/title.png)
 
-Look at a librarian, see their books and prices on a small card, with no trading screen. Then press K to search everyone you've traded with: type "mending" to see who sells it, cheapest first, and make them glow so you can find them.
+[![Wiki](https://raw.githubusercontent.com/MyCelium-GG/Better-Librarians/main/docs/img/page/row-wiki.png)](https://wiki.mycelium-gg.org/betterlibrarians/)[![Get Mycel](https://raw.githubusercontent.com/MyCelium-GG/Better-Librarians/main/docs/img/page/row-mycel.png)](https://www.curseforge.com/minecraft/mc-mods/mycel)
 
-**New in 1.3.0, the restock timer:** see which trades are sold out and exactly when a villager restocks, right on the card and under the trading screen. It also warns you when a villager can't restock at all, like a trading hall cell built too far from its lectern. Works for every working villager, not only librarians.
+![A librarian's card: Mending for 24 and Sharpness V for 31 emeralds, 2 trades sold out, restocks in 0:43](https://raw.githubusercontent.com/MyCelium-GG/Better-Librarians/main/docs/img/page/restock-card.png)
 
-![A librarian's card: Mending 24 and Sharpness V 31 emeralds, 2 trades sold out, Restocks in 0:43](https://wiki.mycelium-gg.org/betterlibrarians/img/restock-card.png?v=130)
+![What it does](https://raw.githubusercontent.com/MyCelium-GG/Better-Librarians/main/docs/img/page/h-what-it-does.png)
 
-![A librarian whose lectern is 4 blocks away: Can't restock here](https://wiki.mycelium-gg.org/betterlibrarians/img/restock-too-far.png?v=130)
+#### You have a hall full of librarians and no idea anymore who sells Mending. Better Librarians remembers it for you. Look at a librarian and a small card shows their books and prices, without opening the trading screen.
 
-- Restock timer: sold-out trades and the time until the next restock, exact with the mod on the server (always in singleplayer), an estimate on other servers
-- Warnings when a villager has no workstation or stands too far from it
-- Card with profession, level, each enchanted book and its emerald price
-- Gold for max-level books, white for the rest
-- Librarian list on K or `/librarians`, nearest first, with distance, direction and stock
-- Villagers are catalogued the first time you open their trades, and the data survives restarts
-- Kept per world and server, so lists don't mix
-- `/vname <name>` renames the villager you look at (`&` codes and `&#RRGGBB`), `/vname clear` removes it
+#### The card also shows their level. Books at their highest level are gold, the rest are white. A villager is remembered from the first time you open their trades, and that stays saved after a restart.
 
-![The trading screen with "2 trades sold out, Restocks in 0:45" under it](https://wiki.mycelium-gg.org/betterlibrarians/img/restock-trades.png?v=130)
+![Search all your librarians](https://raw.githubusercontent.com/MyCelium-GG/Better-Librarians/main/docs/img/page/h-search-all-your-librarians.png)
 
-![The librarian list searched for mending: two librarians sell it, cheapest first](https://wiki.mycelium-gg.org/betterlibrarians/img/search.png)
+#### Press **K** and type what you need, for example "mending". You see everyone who sells it, cheapest first, with distance and direction. Make one glow and walk straight to them.
 
-![Three villagers with colored floating names](https://wiki.mycelium-gg.org/betterlibrarians/img/names.png)
+#### Each world and each server has its own list, so nothing gets mixed up.
 
-## Install
+![The librarian list searched for mending: two librarians sell it, cheapest first](https://raw.githubusercontent.com/MyCelium-GG/Better-Librarians/main/docs/img/page/search.png)
 
-Install it in your own game. Put it on the server too for exact restock times on that server; without it there you get an estimate.
+![Know when they restock](https://raw.githubusercontent.com/MyCelium-GG/Better-Librarians/main/docs/img/page/h-know-when-they-restock.png)
 
-In 11 languages: English, German, Spanish, French, Dutch, Brazilian Portuguese, Russian, Polish, Italian, Japanese and Simplified Chinese.
+#### A trade is sold out and you don't know how long to wait? The card and the trading screen show the time until the next restock. This works for every villager with a job, not only librarians.
 
-Requires [Mycel](https://www.curseforge.com/minecraft/mc-mods/mycel): install it alongside this mod. Minecraft 26.1 to 26.4 on Fabric and NeoForge, and 26.1 to 26.3 on Forge (26.4 follows once Forge supports it), Java 25. On Fabric you also need Fabric API.
+#### It also tells you when a villager can't restock at all, for example because the lectern is too far away from their cell.
 
-Every setting and command is on the [wiki](https://wiki.mycelium-gg.org/betterlibrarians/).
+![The trading screen with 2 trades sold out and Restocks in 0:45 under it](https://raw.githubusercontent.com/MyCelium-GG/Better-Librarians/main/docs/img/page/restock-trades.png)
 
-Also from MyCelium: [Anvil Cost Calculator](https://www.curseforge.com/minecraft/mc-mods/anvil-cost-calculator) · [Brewing+](https://www.curseforge.com/minecraft/mc-mods/brewing-plus) · [InstantXP](https://www.curseforge.com/minecraft/mc-mods/instant-xp-pickup)
+![Give them names](https://raw.githubusercontent.com/MyCelium-GG/Better-Librarians/main/docs/img/page/h-give-them-names.png)
+
+#### Look at a villager and type `/vname` with a name to rename them without a name tag. Colors work too, and `/vname clear` takes the name off again.
+
+![How to install](https://raw.githubusercontent.com/MyCelium-GG/Better-Librarians/main/docs/img/page/h-how-to-install.png)
+
+#### Put Better Librarians and Mycel, the small library all our mods use, into your mods folder. On Fabric you also need Fabric API. It runs in your own game and works on every server. If the server has it too, the restock times are exact. Otherwise they are an estimate. In singleplayer they are always exact.
+
+- **Minecraft**: 26.1 to 26.4
+- **Loaders**: Fabric, Forge and NeoForge
+- **Java**: 25
+- **Languages**: English, German, Spanish, French, Dutch, Brazilian Portuguese, Russian, Polish, Italian, Japanese, Simplified Chinese
+
+#### Every detail is on the wiki.
+
+[![Wiki](https://raw.githubusercontent.com/MyCelium-GG/Better-Librarians/main/docs/img/page/row-wiki.png)](https://wiki.mycelium-gg.org/betterlibrarians/)[![Get Mycel](https://raw.githubusercontent.com/MyCelium-GG/Better-Librarians/main/docs/img/page/row-mycel.png)](https://www.curseforge.com/minecraft/mc-mods/mycel)
+
+![More from MyCelium](https://raw.githubusercontent.com/MyCelium-GG/Better-Librarians/main/docs/img/page/h-more-from-mycelium.png)
+
+[![Anvil Cost Calculator](https://raw.githubusercontent.com/MyCelium-GG/Better-Librarians/main/docs/img/page/row-anvil-cost-calculator.png)](https://www.curseforge.com/minecraft/mc-mods/anvil-cost-calculator)[![Brewing+](https://raw.githubusercontent.com/MyCelium-GG/Better-Librarians/main/docs/img/page/row-brewing.png)](https://www.curseforge.com/minecraft/mc-mods/brewing-plus)[![InstantXP](https://raw.githubusercontent.com/MyCelium-GG/Better-Librarians/main/docs/img/page/row-instantxp.png)](https://www.curseforge.com/minecraft/mc-mods/instant-xp-pickup)
