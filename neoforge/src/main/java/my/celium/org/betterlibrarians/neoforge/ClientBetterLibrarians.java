@@ -18,7 +18,7 @@ import net.minecraft.commands.CommandSourceStack;
 import net.minecraft.commands.Commands;
 import net.neoforged.neoforge.client.event.ClientTickEvent;
 import net.neoforged.neoforge.client.event.RegisterClientCommandsEvent;
-import net.neoforged.neoforge.client.event.RenderGuiEvent;
+import my.celium.org.betterlibrarians.neoforge.compat.HudEvents;
 import net.neoforged.neoforge.client.event.ScreenEvent;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.client.event.RegisterKeyMappingsEvent;
@@ -38,7 +38,7 @@ public final class ClientBetterLibrarians {
         NeoForge.EVENT_BUS.addListener(ClientBetterLibrarians::onRenderForeground);
         NeoForge.EVENT_BUS.addListener(ClientBetterLibrarians::onRenderScreen);
         NeoForge.EVENT_BUS.addListener((ClientPlayerNetworkEvent.LoggingOut event) -> RestockClient.clear());
-        NeoForge.EVENT_BUS.addListener(ClientBetterLibrarians::onRenderGui);
+        HudEvents.afterHud(event -> LookTitleCard.render(event.getGuiGraphics()));
         NeoForge.EVENT_BUS.addListener(ClientBetterLibrarians::onClientTick);
         NeoForge.EVENT_BUS.addListener(ClientBetterLibrarians::onRegisterCommands);
     }
@@ -53,10 +53,6 @@ public final class ClientBetterLibrarians {
         if (event.getScreen() instanceof MerchantScreen merchant) {
             TradeScreenRestock.render(merchant, event.getGuiGraphics());
         }
-    }
-
-    private static void onRenderGui(RenderGuiEvent.Post event) {
-        LookTitleCard.render(event.getGuiGraphics());
     }
 
     private static void onClientTick(ClientTickEvent.Post event) {
