@@ -16,11 +16,11 @@ final class ForgeSetup {
     private ForgeSetup() {
     }
 
-    static void start() {
+    static void start(ModLoadingContext context) {
         BetterLibrariansMod.init();
         TickEvent.ServerTickEvent.Post.BUS.addListener(event -> RestockServer.tick(event.server()));
         if (FMLEnvironment.dist == Dist.CLIENT) {
-            ModLoadingContext.get().registerExtensionPoint(ConfigScreenHandler.ConfigScreenFactory.class,
+            context.registerExtensionPoint(ConfigScreenHandler.ConfigScreenFactory.class,
                     () -> new ConfigScreenHandler.ConfigScreenFactory(
                             (Minecraft minecraft, Screen parent) -> ClientHooks.createConfigScreen(parent,
                                     BetterLibrariansMod.ID)));

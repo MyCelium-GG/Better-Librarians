@@ -16,7 +16,7 @@ import net.minecraftforge.fml.loading.FMLEnvironment;
  */
 @Mod("betterlibrarians")
 public final class BetterLibrariansForge {
-    public BetterLibrariansForge(@SuppressWarnings("unused") FMLJavaModLoadingContext context) {
+    public BetterLibrariansForge(FMLJavaModLoadingContext context) {
         if (!ModList.isLoaded("mycel")) {
             MissingMycel.logOnce();
             PlayerEvent.PlayerLoggedInEvent.BUS.addListener(event -> {
@@ -29,6 +29,6 @@ public final class BetterLibrariansForge {
             }
             return;
         }
-        ForgeSetup.start();
+        ForgeSetup.start(context);
     }
 }
